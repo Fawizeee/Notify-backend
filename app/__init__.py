@@ -1,0 +1,2 @@
+"""WebNotify Backend Application."""
+
